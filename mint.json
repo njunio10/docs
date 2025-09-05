@@ -1,0 +1,54 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Suporte",
+  "logo": "/logo/Principal.png",
+  "favicon": "/logo/Logo_Principal.png",
+  "colors": {
+    "primary": "#2F9E44",
+    "light": "#A9E34B",
+    "dark": "#2F9E44",
+    "anchors": {
+      "from": "#0F3D0F",
+      "to": "#2F9E44"
+    }
+  },
+  "modeToggle": {
+    "default": "light"
+  },
+
+  "topbarCtaButton": {
+    "name": "Entre em contato",
+    "url": "https://convel.app/"
+  },
+  "topbarLinks": [
+    {
+      "name": "Suporte",
+      "url": "https://wa.me/556292420825"
+    }
+  ],
+  "anchors": [
+    {
+      "name": "Suporte",
+      "icon": "whatsapp",
+      "url": "https://wa.me/556292420825"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Geral",
+      "pages": ["geral/intro"]
+    },
+    {
+      "group": "Produtos",
+      "icon": "box",
+      "pages": [
+        "duvidas/produtos/como-criar-produto"
+      ]
+    }
+  ],
+  "backgroundImage": "/background.png",
+  "footerSocials": {
+    "instagram": "https://www.instagram.com/convel.app/",
+    "facebook": "https://www.facebook.com/profile.php?id=61579974212379"
+  }
+}
